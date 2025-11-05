@@ -1,0 +1,28 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Mood Changer</title>
+  <link rel="stylesheet" href="moodchanger.css"> 
+</head>
+<body>
+  <div class="container">
+    <h1>😄 Mood Changer App</h1>
+    <p>Click on your mood:</p>
+
+    <div class="buttons">
+      <button onclick="changeMood('happy')">Happy</button>
+      <button onclick="changeMood('sad')">Sad</button>
+      <button onclick="changeMood('angry')">Angry</button>
+      <button onclick="changeMood('excited')">Excited</button>
+    </div>
+
+    <div class="mood-display">
+      <p id="emoji">🙂</p>
+      <h2 id="message">How are you feeling today?</h2>
+    </div>
+  </div>
+
+  <script src="moodchanger.js"></script>
+</body>
